@@ -49,6 +49,11 @@ namespace MyArcade
 		private float bannerTimer;
 		private float hintTimer = 14f;
 
+		private void Awake()
+		{
+			ResponsiveLayout.Apply(canvasRect);
+		}
+
 		public void Bind(GameManager manager, Player owner, AudioDirector audio)
 		{
 			game = manager;
